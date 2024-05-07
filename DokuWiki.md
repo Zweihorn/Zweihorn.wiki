@@ -39,6 +39,8 @@ Please follow the [GraphicsMagick Windows Installation](http://www.graphicsmagic
 gm convert input.gif output.png
 ```
 
+NOTE: One may consult the article [How to Open Command Prompt (Windows 11, 10, 8, 7, etc.)](https://www.lifewire.com/how-to-open-command-prompt-2618089) if unsure.
+
 Quite similar to the GNU/Linux example described below.
 
 
@@ -60,6 +62,8 @@ Transforming several files over a range of graphical data formats is easily supp
 ```
 sips -s format png ./*.gif --out mypng-folder
 ```
+
+NOTE: This operation needs the Command Line Interface (CLI) by help of the Apple Terminal app and please first read the [Terminal User Guide for Mac - Apple Support](https://support.apple.com/guide/terminal/welcome/mac) if unsure.
 
 The above command would collect any GIF files in the working directory i.e. the current folder and would produce a new sub-folder containing the new PNG files in the result of graphical transformation. By help of man sips one may read the applicable manual page on Apple Mac OS X / macOS first.
 
