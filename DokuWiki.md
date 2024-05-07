@@ -2,7 +2,7 @@
 
 **[DokuWiki](https://www.dokuwiki.org/dokuwiki)** is a simple to use and highly versatile [Open Source](https://en.wikipedia.org/wiki/Free_and_open-source_software) [wiki software](https://en.wikipedia.org/wiki/wiki%20software) that doesn't require a database. The original DokuWiki engine is licensed under the [GNU General Public License](http://www.gnu.org/licenses/gpl.html) Version 2.
 
-[This wiki](https://github.com/Zweihorn/Zweihorn/wiki) here obviously is NOT a part of [DokuWiki](http://forum.dokuwiki.org/) and provides just some independent background information which I find useful. As the quite active [DokuWiki developers](https://www.dokuwiki.org/development) and the [DokuWiki Community](https://www.dokuwiki.org/teams:getting_involved) want to streamline their collaborative efforts a too broad background information might look somewhat "off-topic" to them. Thus my extra content was moved here accordingly.
+[This wiki](https://github.com/Zweihorn/Zweihorn/wiki) here obviously is NOT a part of [DokuWiki](http://forum.dokuwiki.org/) and provides just some independent background information which I find useful.
 
 # Changing the DokuWiki Logo
 
@@ -70,6 +70,7 @@ The above command would collect any GIF files in the working directory i.e. the 
 
 In the past there was a [text with similar content on DokuWiki](https://www.dokuwiki.org/logo?rev=1714913653) which was established by myself but became shortened occasionally. Please note this shorting finds my full support and complete understanding of the rationale.
 
+As the quite active [DokuWiki developers](https://www.dokuwiki.org/development) and the [DokuWiki Community](https://www.dokuwiki.org/teams:getting_involved) want to streamline their collaborative efforts a too broad background information might look somewhat "off-topic" to them. Thus my extra content was moved here accordingly.
 
 ### SVG Data Format
 
