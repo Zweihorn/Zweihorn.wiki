@@ -1,0 +1,5 @@
+# The DokuWiki wiki engine
+
+**[DokuWiki](https://www.dokuwiki.org/dokuwiki)** is a simple to use and highly versatile [Open Source](https://en.wikipedia.org/wiki/Free_and_open-source_software) [wiki software](https://en.wikipedia.org/wiki/wiki%20software) that doesn't require a database. The original DokuWiki engine is licensed under the [GNU General Public License](http://www.gnu.org/licenses/gpl.html) Version 2.
+
+This wiki here is not part of DokuWiki and provides just some independent background information which I find useful. As the quite active [DokuWiki developers](https://www.dokuwiki.org/development) and the [DokuWiki Community](http://forum.dokuwiki.org/) want to streamline their collaborative efforts a too broad background information might look somewhat "off-topic" to them and my extra content was moved here accordingly.
