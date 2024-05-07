@@ -1,0 +1,1 @@
+© @Zweihorn - 2024 - Germany (DE), European Union (EU) - [Licensed under the EUPL](https://github.com/Zweihorn/Zweihorn/blob/main/MAINTAINER.md)
