@@ -1,0 +1,5 @@
+# Welcome to the Zweihorn wiki!
+
+Hopefully, you have visited the [README](https://github.com/Zweihorn/Zweihorn_fascicle/blob/main/README.md) already or please consider [reading this page](https://github.com/Zweihorn/Zweihorn_fascicle/blob/main/README.md) at your earliest convenience.
+
+Please note the [DokuWiki project](https://www.dokuwiki.org/) provides a quite useful and easily scalable free wiki engine for both commercial and private use cases.
