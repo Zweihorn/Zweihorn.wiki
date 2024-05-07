@@ -6,7 +6,7 @@
 
 # Changing the DokuWiki Logo
 
-The default `dokuwiki-logo.svg` DokuWiki Logo is provided in the versatile SVG data format. Nevertheless, changing the default [DokuWiki Logo](https://www.dokuwiki.org/logo) might be useful if localizing the DokuWiki engine for ones local needs. This is described sufficiently in principal at that page already like follows:
+The default `dokuwiki-logo.svg` DokuWiki Logo is provided in the versatile SVG data format. Nevertheless, changing the default [DokuWiki Logo](https://www.dokuwiki.org/logo) might be useful if localizing the DokuWiki engine for one's local needs. This is described sufficiently in principal at that page already as follows:
 
 * [Changing the Logo for the default DokuWiki Template](http://www.dokuwiki.org/template:dokuwiki#changing_the_logo)
 * [Changing the Logos for the sprintdoc Template](http://www.dokuwiki.org/template:sprintdoc#logos)
@@ -74,6 +74,9 @@ In the past there was a [text with similar content on DokuWiki](https://www.doku
 ### SVG Data Format
 
 Obviously, the a.m. `dokuwiki-logo.svg` DokuWiki Logo was created in an older version of Inkscape (90 DPI) and we may want to make it more compatible with newer versions (96 DPI). Thus „Scaling the whole document – This file contains digital artwork for screen display“ would be the most appropriate option for this document in the current [Inkscape 1.3.2 release](https://inkscape.org/release/inkscape-1.3.2/).
+
+An example picture from the Inkscape GUI is given below:
+![Inkscape example 2024-05-04](https://github.com/Zweihorn/Zweihorn/assets/4863737/80740027-ec53-47ee-9766-a617d7b480db)
 
 
 ### GIF & PNG
