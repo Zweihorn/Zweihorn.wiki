@@ -11,11 +11,11 @@ The default `dokuwiki-logo.svg` DokuWiki Logo is provided in the versatile SVG d
 * [Changing the Logo for the default DokuWiki Template](http://www.dokuwiki.org/template:dokuwiki#changing_the_logo)
 * [Changing the Logos for the sprintdoc Template](http://www.dokuwiki.org/template:sprintdoc#logos)
 
-However, not everybody has a logo available out of the box or might welcome some more basic understanding of the technical background.
+However, not everybody has a logo available out of the box and might even welcome some more basic understanding of the technical background.
 
-## Tools for Logos & Icons
+## Image Tools for Logos & Icons
 
-The Open Source community provides some excellent tools for establishing and transforming graphical data in almost all formats and there is some additional explanations on the technical background available, like:
+The Open Source community provides some excellent tools for establishing and transforming graphical data in almost all image formats and there is some additional explanations on the technical background available, like:
 1. [Inkscape](https://inkscape.org/) – A powerful, free design tool
 1. [GIMP](https://www.gimp.org/) – The Free & Open Source Image Editor
 1. [GraphicsMagick](http://www.graphicsmagick.org/) – Free Image Processing System
@@ -52,12 +52,12 @@ The Debian GNU/Linux package [graphicsmagick](https://packages.debian.org/bookwo
 gm convert input.gif output.png
 ```
 
-The above command would just transform and copy the input.gif GIF to a new output.png PNG file. Please be aware of many more options as GraphicsMagick's gm provides a full suite of utilities for creating, comparing, converting, editing, and displaying images.
+The above command would just transform and copy the `input.gif` GIF to a new `output.png` PNG file. Please be aware of many more options as GraphicsMagick's _gm_ provides a full suite of utilities for creating, comparing, converting, editing, and displaying image formats.
 
 
 ### Mac OS X / macOS
 
-Transforming several files over a range of graphical data formats is easily supported by help of the CLI[^2] tool Scriptable Image Processing System (SIPS) on Mac OS X / macOS out of the box e.g., as follows:
+Transforming several files over a range of graphical data formats is easily supported by help of the CLI[^2] tool _Scriptable Image Processing System (SIPS)_ on Mac OS X / macOS out of the box e.g., as follows:
 
 ```
 sips -s format png ./*.gif --out mypng-folder
@@ -65,7 +65,7 @@ sips -s format png ./*.gif --out mypng-folder
 
 NOTE: This operation needs the Command Line Interface (CLI) by help of the Apple Terminal app and please first read the [Terminal User Guide for Mac - Apple Support](https://support.apple.com/guide/terminal/welcome/mac) if unsure.
 
-The above command would collect any GIF files in the working directory i.e. the current folder and would produce a new sub-folder containing the new PNG files in the result of graphical transformation. By help of man sips one may read the applicable manual page on Apple Mac OS X / macOS first.
+The above command would collect any GIF files in the working directory i.e. the current folder and would produce a new sub-folder containing the new PNG files in the result of graphical transformation. By help of the command line `man sips` one may read the applicable manual page on Apple Mac OS X / macOS first.
 
 
 ## Legacy
@@ -93,7 +93,7 @@ However, the [Portable Network Graphics (PNG)](https://en.wikipedia.org/wiki/PNG
 
 ***
 
-[Footnotes now supported in Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) but something at GitHub or with my coding markdown went wrong, obviously.
+[Footnotes now supported in Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) should work but something at GitHub or with my current markdown coding went wrong, obviously. Thus I provided the extra notes above.
 
 [^1]: One may consult the article [How to Open Command Prompt (Windows 11, 10, 8, 7, etc.)](https://www.lifewire.com/how-to-open-command-prompt-2618089) if unsure.
 
