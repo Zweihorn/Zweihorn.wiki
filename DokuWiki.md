@@ -86,6 +86,11 @@ One may recall the former [Unisys and LZW patent enforcement](https://en.wikiped
 
 However, the [Portable Network Graphics (PNG)](https://en.wikipedia.org/wiki/PNG) was designed as a replacement for GIF during that time. Please note PNG offers better compression and more features than GIF, with animation being the only significant exception apparently. Nevertheless, a specially crafted GIF like the a.m. dokuwiki-16.gif document can offer an excellent choice and till today is state of the art.
 
+
+***
+
+[Footnotes now supported in Markdown fields](https://github.blog/changelog/2021-09-30-footnotes-now-supported-in-markdown-fields/) but something at GitHub or with my coding markdown went wrong, obviously.
+
 [^1]: One may consult the article [How to Open Command Prompt (Windows 11, 10, 8, 7, etc.)](https://www.lifewire.com/how-to-open-command-prompt-2618089) if unsure.
 
 [^2]: This operation needs the Command Line Interface (CLI) by help of the Apple Terminal app and please first read the [Terminal User Guide for Mac - Apple Support](https://support.apple.com/guide/terminal/welcome/mac) if unsure.
