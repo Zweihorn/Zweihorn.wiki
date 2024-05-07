@@ -2,11 +2,11 @@
 
 **[DokuWiki](https://www.dokuwiki.org/dokuwiki)** is a simple to use and highly versatile [Open Source](https://en.wikipedia.org/wiki/Free_and_open-source_software) [wiki software](https://en.wikipedia.org/wiki/wiki%20software) that doesn't require a database. The original DokuWiki engine is licensed under the [GNU General Public License](http://www.gnu.org/licenses/gpl.html) Version 2.
 
-[This wiki](https://github.com/Zweihorn/Zweihorn/wiki) here is not a part of [DokuWiki](http://forum.dokuwiki.org/) and provides just some independent background information which I find useful. As the quite active [DokuWiki developers](https://www.dokuwiki.org/development) and the [DokuWiki Community](https://www.dokuwiki.org/teams:getting_involved) want to streamline their collaborative efforts a too broad background information might look somewhat "off-topic" to them and my extra content was moved here accordingly.
+[This wiki](https://github.com/Zweihorn/Zweihorn/wiki) here obviously is NOT a part of [DokuWiki](http://forum.dokuwiki.org/) and provides just some independent background information which I find useful. As the quite active [DokuWiki developers](https://www.dokuwiki.org/development) and the [DokuWiki Community](https://www.dokuwiki.org/teams:getting_involved) want to streamline their collaborative efforts a too broad background information might look somewhat "off-topic" to them. Thus my extra content was moved here accordingly.
 
 # Changing the DokuWiki Logo
 
-The default `dokuwiki-logo.svg` DokuWiki Logo is provided in the versatile SVG data format. However, changing the default [DokuWiki Logo](https://www.dokuwiki.org/logo) might be useful if localizing the DokuWiki engine for ones local needs. This is described sufficiently in principal at that page already like follows:
+The default `dokuwiki-logo.svg` DokuWiki Logo is provided in the versatile SVG data format. Nevertheless, changing the default [DokuWiki Logo](https://www.dokuwiki.org/logo) might be useful if localizing the DokuWiki engine for ones local needs. This is described sufficiently in principal at that page already like follows:
 
 * [Changing the Logo for the default DokuWiki Template](http://www.dokuwiki.org/template:dokuwiki#changing_the_logo)
 * [Changing the Logos for the sprintdoc Template](http://www.dokuwiki.org/template:sprintdoc#logos)
@@ -15,7 +15,7 @@ However, not everybody has a logo available out of the box or might welcome some
 
 ## Tools for Logos & Icons
 
-The Open Source community provides some excellent tools for establishing and transforming graphical data in almost all formats and there is some explanations on the technical background available, like:
+The Open Source community provides some excellent tools for establishing and transforming graphical data in almost all formats and there is some additional explanations on the technical background available, like:
 1. [Inkscape](https://inkscape.org/) – A powerful, free design tool
 1. [GIMP](https://www.gimp.org/) – The Free & Open Source Image Editor
 1. [GraphicsMagick](http://www.graphicsmagick.org/) – Free Image Processing System
@@ -33,7 +33,7 @@ However, there may be the need to provide other graphical data formats for both 
 
 ### MS-Windows
 
-Please follow the [GraphicsMagick Windows Installation](http://www.graphicsmagick.org/INSTALL-windows.html) procedure. After successful installation select „Command Prompt“ from the Windows Start menu[2)](http://www.dokuwiki.org/dokuwiki:dokuwiki_logo_english#fn__2) and within the window type:
+Please follow the [GraphicsMagick Windows Installation](http://www.graphicsmagick.org/INSTALL-windows.html) procedure. After successful installation select „Command Prompt“ from the Windows Start menu[^1] and within the window type:
 
 ```
 gm convert input.gif output.png
@@ -55,7 +55,7 @@ The above command would just transform and copy the input.gif GIF to a new outpu
 
 ### Mac OS X / macOS
 
-Transforming several files over a range of graphical data formats is easily supported by help of the CLI[3)](http://www.dokuwiki.org/dokuwiki:dokuwiki_logo_english#fn__3) tool SIPS on Mac OS X / macOS out of the box e.g., as follows:
+Transforming several files over a range of graphical data formats is easily supported by help of the CLI[^2] tool Scriptable Image Processing System (SIPS) on Mac OS X / macOS out of the box e.g., as follows:
 
 ```
 sips -s format png ./*.gif --out mypng-folder
@@ -81,3 +81,7 @@ Obviously, the a.m. `dokuwiki-logo.svg` DokuWiki Logo was created in an older ve
 One may recall the former [Unisys and LZW patent enforcement](https://en.wikipedia.org/wiki/GIF#Unisys_and_LZW_patent_enforcement) discussion concerning the legal availability of the GIF data format. Nevertheless, the [Lempel–Ziv–Welch (LZW)](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Welch) class of lossless data-compression algorithms itself (and consequently GIF) have been free to use since July 2004.
 
 However, the [Portable Network Graphics (PNG)](https://en.wikipedia.org/wiki/PNG) was designed as a replacement for GIF during that time. Please note PNG offers better compression and more features than GIF, with animation being the only significant exception apparently. Nevertheless, a specially crafted GIF like the a.m. dokuwiki-16.gif document can offer an excellent choice and till today is state of the art.
+
+[^1]: One may consult the article [How to Open Command Prompt (Windows 11, 10, 8, 7, etc.)](https://www.lifewire.com/how-to-open-command-prompt-2618089) if unsure.
+
+[^2]: This operation needs the Command Line Interface (CLI) by help of the Apple Terminal app and please first read the [Terminal User Guide for Mac - Apple Support](https://support.apple.com/guide/terminal/welcome/mac) if unsure.
