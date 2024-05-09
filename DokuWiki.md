@@ -78,11 +78,10 @@ As the quite active [DokuWiki developers](https://www.dokuwiki.org/development) 
 
 ### SVG Data Format
 
-Obviously, the a.m. `dokuwiki-logo.svg` DokuWiki Logo was created in an older version of Inkscape (90 DPI) and we may want to make it more compatible with newer versions (96 DPI). Thus „Scaling the whole document – This file contains digital artwork for screen display“ would be the most appropriate option for this document in the current [Inkscape 1.3.2 release](https://inkscape.org/release/inkscape-1.3.2/).
-
-An example picture from the Inkscape GUI is given below:
+One may open the `dokuwiki-logo.svg` file of the [default DokuWiki Logo](https://www.dokuwiki.org/logo) by help of the Inkscape design tool.  An example picture from the current Inkscape GUI is given below:
 ![Inkscape example 2024-05-04](https://github.com/Zweihorn/Zweihorn/assets/4863737/80740027-ec53-47ee-9766-a617d7b480db)
 
+Obviously, the a.m. `dokuwiki-logo.svg` DokuWiki Logo was created in an older version of Inkscape (90 DPI) and we may want to make it more compatible with newer versions (96 DPI). Thus „Scaling the whole document – This file contains digital artwork for screen display“ would be the most appropriate option for this document in the current [Inkscape 1.3.2 release](https://inkscape.org/release/inkscape-1.3.2/).
 
 ### GIF & PNG
 
