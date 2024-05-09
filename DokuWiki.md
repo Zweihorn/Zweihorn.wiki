@@ -52,7 +52,7 @@ The Debian GNU/Linux package [graphicsmagick](https://packages.debian.org/bookwo
 gm convert input.gif output.png
 ```
 
-The above command would just transform and copy the `input.gif` GIF to a new `output.png` PNG file. Please be aware of many more options as GraphicsMagick's _gm_ provides a full suite of utilities for creating, comparing, converting, editing, and displaying image formats.
+The above command would just transform and copy the `input.gif` GIF to a new `output.png` PNG file. Please be aware of [many more options](http://www.graphicsmagick.org/utilities.html) as GraphicsMagick's _gm_ provides a full suite of utilities for creating, comparing, converting, editing, and displaying image formats.
 
 
 ### Mac OS X / macOS
