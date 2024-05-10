@@ -2,4 +2,6 @@
 
 Hopefully, you have visited the [README](https://github.com/Zweihorn/Zweihorn/blob/main/README.md) already or please consider [reading this page](https://github.com/Zweihorn/Zweihorn_fascicle/blob/main/README.md) at your earliest convenience.
 
+Naturally, "Zweihorn" is not a project name and is not my true name but an [alter ego](https://en.wikipedia.org/wiki/Alter_ego) (or [modernistic](https://en.wikipedia.org/wiki/Modernism) a simple [avatar](https://en.wikipedia.org/wiki/Avatar_(computing))) like my former "TP75" ([RIP](https://en.wikipedia.org/wiki/Rest_in_peace)) alter ego was.
+
 Please note the [DokuWiki project](https://www.dokuwiki.org/) provides a quite useful and easily scalable free wiki engine for both commercial and private use cases. Thus find [some additional information on DokuWiki](https://github.com/Zweihorn/Zweihorn/wiki/DokuWiki) in this wiki respectively.
