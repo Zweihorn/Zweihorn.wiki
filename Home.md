@@ -1,4 +1,4 @@
-# Welcome to a so-called "Home of a lonesome cowboy not called Lucky Luke"
+# Home of a lonesome cowboy not called Lucky Luke
 
 Hopefully, you have visited the [README](https://github.com/Zweihorn/Zweihorn/blob/main/README.md) already or please consider [reading this page](https://github.com/Zweihorn/Zweihorn_fascicle/blob/main/README.md) at your earliest convenience.
 
